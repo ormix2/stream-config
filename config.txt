@@ -6,3 +6,4 @@ NAKASTREAM=https://naka.cx;https://github.com/ormix2/stream-config/blob/main/nak
 openflix=https://openflix.pro;https://github.com/ormix2/stream-config/blob/main/openflix.png?raw=true;SERIES ET FILMS
 french-stream=https:https://french-stream.net/;https://github.com/ormix2/stream-config/blob/main/french.webp?raw=true;SERIES ET FILMS
 cinejoy=https://cinejoy.pk/;;SERIES ET FILMS
+gotaku=https://gotaku.to/;;ANIMES
