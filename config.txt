@@ -1,4 +1,4 @@
-FEXINI=https://miaw.tv/;https://raw.githubusercontent.com/ormix2/stream-config/main/images (1).jpeg;SERIES ET FILMS
+Miaw=https://miaw.tv/;https://raw.githubusercontent.com/ormix2/stream-config/main/images (1).jpeg;SERIES ET FILMS
 NAKIOS=https://nakios.live;https://github.com/ormix2/stream-config/blob/main/nakios.png?raw=true;SERIES ET FILMS
 ANIME-SAMA=https://anime-sama.tv;https://raw.githubusercontent.com/anime-sama/IMG/img/autres/logo.png;ANIMES
 PIDOOV=https://fronav.com/xv5lzk/home/pidoov;https://github.com/ormix2/stream-config/blob/main/pidoov.webp?raw=true;FILMS
