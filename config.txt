@@ -7,4 +7,4 @@ openflix=https://openflix.pro;https://github.com/ormix2/stream-config/blob/main/
 french-stream=https:https://french-stream.net/;https://github.com/ormix2/stream-config/blob/main/french.webp?raw=true;SERIES ET FILMS
 cinejoy=https://cinejoy.pk/;;SERIES ET FILMS
 gotaku=https://gotaku.to/;;ANIMES
-Miaw=https://miaw.ltd;https://raw.githubusercontent.com/ormix2/stream-config/main/images (1).jpeg;TV
+Miaw-tv=https://miaw.ltd;https://raw.githubusercontent.com/ormix2/stream-config/main/images (1).jpeg;TV
